@@ -1,8 +1,16 @@
 # Overview
 
-To start using the System, you must select one of the 44 instances of MaScLib (MaSc standing for Manufacturing Scheduling) a set of instances to provide an industrial basis to test scheduling algorithms, developed by ILOG (IBM). Instances with prefix STC have setup time and cost, and instances with the suffix "a" don’t have penalty weights.
+After all necessary packages have been successfully installed, the program will be initialized using the command:
+
+`python application.py`
+
+In total there are 44 instances of MaScLib (Manufacturing Scheduling Library), a set of problems to provide an industrial basis to test scheduling algorithms developed by ILOG (IBM). Instances with prefix STC have setup time and costs between jobs, and instances with the suffix "a" jobs don’t have penalty weights.
 
 <img src="https://github.com/alexmarinho/IG/blob/master/images/wiki/select_instance.png" width="400">
+
+###### Ruiz and Stutzle Iterated Greedy Algorithm Structure
+
+***
 
 ### Instance Information
 
