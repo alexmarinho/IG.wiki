@@ -1,4 +1,3 @@
-# The Metaheuristic Iterated Greedy
 The Iterated Greedy metaheuristic proposed by Ruiz and Stützle has two phases working in an iterative way. In the phase of destruction, some tasks are eliminated from the current solution, obtaining a partial solution, and in the construction phase, the tasks are inserted in this partial solution until forming a new complete solution. Then the Algorithm goes into a loop until the stop criterion is satisfied. 
 
 <img src="https://github.com/alexmarinho/IG/blob/master/images/wiki/IG_ruiz_stutzle.png" width="500">
@@ -13,7 +12,7 @@ The following flowcharts illustrate the general structure of the proposed algori
 #### The Iterated Greedy developed for MaScLib instances
 
 
-### Destroy Phase
+### Destruction Phase
 In this phase, the algorithm randomly selects performed jobs to be unperformed. The number of jobs to be selected can be a fixed or variable, defined by random values between a range or defined by a triangular statistical distribution, chosen by the user before the execution. After removing the jobs from the performed sequence, the algorithm will move the jobs to the right to be processed as soon as possible.
 
 <img src="https://github.com/alexmarinho/IG/blob/master/images/wiki/destruction_scheme.png" width="650">
@@ -42,3 +41,9 @@ Initially, the algorithm will randomly choose an unperformed job, and then defin
 The following flowchart illustrates the operation of this procedure.
 
 <img src="https://github.com/alexmarinho/IG/blob/master/images/swap.png" width="400">
+
+
+
+## Acceptance and stopping criteria
+
+After the construction phase, the algorithm can start a new iteration destroying the iterated solution or destroying the best solution found during the runtime. This acceptance criterion must be defined before the execution of the algorithm. Using the best solution during runtime can lead to a shorter execution time, however, in some cases, also lead to situations of stagnation of possibilities due to insufficient solution diversification. The algorithm is terminated if one of the stop criteria is satisfied, being them: the execution time exceeds the stipulated maximum time, or the algorithm obtains a solution with equal or lower result that defined before execution.
