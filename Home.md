@@ -1,46 +1,10 @@
-# Welcome to the IG wiki!
+# An Iterated Greedy algorithm applied in scheduling with rejection and tardiness penalties
+## Overview
+In classical scheduling problems, it is assumed that all jobs are to be processed. However, in many practical cases, especially on make-to-order production systems, accept all requests may cause a delay in the completion of orders, leading to higher inventory costs and customer dissatisfaction. For being more similar to real problems, the study of scheduling with rejection has received great attention by researchers in the past decade.
 
-The Iterated Greedy metaheuristic proposed by Ruiz and Stützle has two phases working in an iterative way. In the phase of destruction, some tasks are eliminated from the current solution, obtaining a partial solution, and in the construction phase, the tasks are inserted in this partial solution until forming a new complete solution. 
+This study aimed to develop an algorithm based on Iterated Greedy technique and apply it in a scheduling problem with rejection and tardiness penalties, in a single machine environment, comparing the results with those found by other metaheuristics in the literature. The Iterated Greedy metaheuristic proposed by Ruiz and Stützle (2005) has two phases working in an iterative way. In the phase of destruction, some tasks are eliminated from the current solution, obtaining a partial solution, and in the construction phase, the tasks are inserted in this partial solution until forming a new complete solution. In this application, the basic structure of the Iterated Greedy algorithm was expanded to solve problems of scheduling with rejection and tardiness penalty.
 
-[[https://github.com/alexmarinho/IG/blob/master/images/wiki/IG_ruiz_stutzle.png]]
-
-
-For this new metaheuristic, the basic structure of the Iterated Greedy algorithm was expanded to solve problems of scheduling with rejection and tardiness penalty.
-
-Iterated Greedy expanded for this problem
-[[https://github.com/alexmarinho/IG/blob/master/images/ig.png]]
-
-Destroy phase
-[[https://github.com/alexmarinho/IG/blob/master/images/destroy.png]]
-
-Insert
-[[https://github.com/alexmarinho/IG/blob/master/images/insert.png]]
-Swap
-[[https://github.com/alexmarinho/IG/blob/master/images/swap.png]]
-
-# Overview
-
-To start using the System, you must select one of the 44 instances of MaScLib (MaSc standing for Manufacturing Scheduling) a set of instances to provide an industrial basis to test scheduling algorithms, developed by ILOG (IBM). Instances with prefix STC have setup time and cost, and instances with the suffix "a" don’t have penalty weights.
-
-[[]]
+From a set of instances to provide an industrial basis to test scheduling algorithms known as MascLib (MaSc standing for Manufacturing Scheduling) developed by ILOG (IBM), the algorithm must decide what job should or should not be done by setting a schedule so that all constraints of the problem are obeyed and the optimization criterion is minimized. The optimization criterion is a linear combination of the sum of the jobs processed costs (other than processing costs, setup costs and tardiness costs may occur), and the sum of rejection costs of unprocessed jobs. The results found by the algorithm proposed (in terms of results and computational time) were equivalent to the results obtained by the metaheuristics in the literature Thevenin, Zufferey, Widmer (2015). Regarding the 44 instances tested, 36 had results equal to the optimal solution in the literature, 2 had better than optimal solution and the rest obtained results close to optimal.
 
 
 
-Instance Information
-[[https://github.com/alexmarinho/IG/blob/master/images/wiki/Instance_info.png]]
-
-
-Algorithm Timer
-[[https://github.com/alexmarinho/IG/blob/master/images/wiki/algorithm_timer.png]]
-
-Results
-[[https://github.com/alexmarinho/IG/blob/master/images/wiki/results_1.png]]
-
-Results Spreadsheet
-[[https://github.com/alexmarinho/IG/blob/master/images/wiki/results_spreadsheet.png]]
-
-Runtime Solutions
-[[https://github.com/alexmarinho/IG/blob/master/images/wiki/runtime_solutions.png]]
-
-Runtime Chart
-[[https://github.com/alexmarinho/IG/blob/master/images/wiki/runtime_chart.png]]
