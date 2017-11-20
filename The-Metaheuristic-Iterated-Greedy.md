@@ -1,25 +1,26 @@
+## The Classic Iterated Greedy developed by Ruiz and Stutzle
 The Iterated Greedy metaheuristic proposed by Ruiz and Stützle has two phases working in an iterative way. In the phase of destruction, some tasks are eliminated from the current solution, obtaining a partial solution, and in the construction phase, the tasks are inserted in this partial solution until forming a new complete solution. Then the Algorithm goes into a loop until the stop criterion is satisfied. 
 
 <img src="https://github.com/alexmarinho/IG/blob/master/images/wiki/IG_ruiz_stutzle.png" width="500">
 
-##### The Classic Iterated Greedy developed by Ruiz and Stutzle
+## The Iterated Greedy developed for MaScLib instances
 
-## The Iterated Greedy Algorithm proposed
 The following flowcharts illustrate the general structure of the proposed algorithm. The basic structure of the Iterated Greedy was expanded to solve problems of scheduling with rejection and tardiness penalty.
 
 <img src="https://github.com/alexmarinho/IG/blob/master/images/ig.png" width="600">
 
-#### The Iterated Greedy developed for MaScLib instances
+
 
 
 ### Destruction Phase
 In this phase, the algorithm randomly selects performed jobs to be unperformed. The number of jobs to be selected can be a fixed or variable, defined by random values between a range or defined by a triangular statistical distribution, chosen by the user before the execution. After removing the jobs from the performed sequence, the algorithm will move the jobs to the right to be processed as soon as possible.
 
-<img src="https://github.com/alexmarinho/IG/blob/master/images/wiki/destruction_scheme.png" width="650">
+<img src="https://github.com/alexmarinho/IG/blob/master/images/wiki/destruction_scheme.png" width="400">
 
 
 The following flowchart illustrates the operation of this phase.
-<img src="https://github.com/alexmarinho/IG/blob/master/images/destroy.png" width="650">
+
+<img src="https://github.com/alexmarinho/IG/blob/master/images/wiki/destroy_flow.png" width="400">
 
 ## Construction Phase
 The construction phase is divided into two processes. The first one will try to insert all unperformed jobs in the performed jobs sequence. A second process can be executed after, with the objective of improving the solution looking for possibilities of swapping between the unperformed and performed jobs.
@@ -31,7 +32,7 @@ The insert procedure tries to insert unperformed jobs in all possible positions 
 
 The following flowchart illustrates the operation of this procedure.
 
-<img src="https://github.com/alexmarinho/IG/blob/master/images/insert.png" width="400">
+<img src="https://github.com/alexmarinho/IG/blob/master/images/insert.png" width="650">
 
 ### Swap
 Initially, the algorithm will randomly choose an unperformed job, and then define whether is possible a performed job be swapped. The following figure illustrates the operation of this procedure with a numerical example.
@@ -40,7 +41,7 @@ Initially, the algorithm will randomly choose an unperformed job, and then defin
 
 The following flowchart illustrates the operation of this procedure.
 
-<img src="https://github.com/alexmarinho/IG/blob/master/images/swap.png" width="400">
+<img src="https://github.com/alexmarinho/IG/blob/master/images/swap.png" width="650">
 
 
 
