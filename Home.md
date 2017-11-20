@@ -1,5 +1,3 @@
-## An Iterated Greedy algorithm applied in scheduling with rejection and tardiness penalties
-
 ### Table of Contents: 
 
 1. [Overview](/alexmarinho/IG/wiki/1.-Overview)
