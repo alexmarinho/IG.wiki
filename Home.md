@@ -1,7 +1,18 @@
-### Table of Contents: 
+# Documentation has moved
 
-1. [Overview](/alexmarinho/IG/wiki/1.-Overview)
-2. [The Manufacturing Scheduling with Rejection and Tardiness Penalties](/alexmarinho/IG/wiki/2.-The-Manufacturing-Scheduling-with-Rejection-and-Tardiness-Penalties)
-3. [The Metaheuristic Iterated Greedy](/alexmarinho/IG/wiki/3.-The-Metaheuristic-Iterated-Greedy)
-4. [How to use the Application](/alexmarinho/IG/wiki/4.-How-to-use-the-Application)
-5. [External Links](/alexmarinho/IG/wiki/5.-External-Links)
+These pages documented the 2015–2017 Excel/VBA and PyQt version of the project.
+They were last updated in **2020**, their figures no longer resolve, and the
+application they describe now lives only in `legacy/`. Rather than leave stale
+instructions standing, the wiki has been retired — everything it covered is now
+maintained in the repository itself.
+
+| What you want | Where it lives now |
+|---|---|
+| **Understand it** — interactively | **[alexmarinho.github.io/IG](https://alexmarinho.github.io/IG/)** — the real engine, running in your browser |
+| The model and the method | [`docs/algorithm.md`](https://github.com/alexmarinho/IG/blob/master/docs/algorithm.md) |
+| Does it actually work? | [`RESULTS.md`](https://github.com/alexmarinho/IG/blob/master/RESULTS.md) — benchmark scorecard and the three verification layers |
+| Install and run it | [`README.md`](https://github.com/alexmarinho/IG/blob/master/README.md) |
+| Sources and lineage | [`docs/algorithm.md#sources-and-lineage`](https://github.com/alexmarinho/IG/blob/master/docs/algorithm.md#sources-and-lineage) — Ruiz & Stützle, Thevenin et al., MaScLib |
+
+The original application these pages described is preserved, unchanged, under
+[`legacy/`](https://github.com/alexmarinho/IG/tree/master/legacy).
